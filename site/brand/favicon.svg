@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hangul Choseong Search">
+  <style>
+    .frame { fill: #111318; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #F5F3EE; }
+    }
+  </style>
+  <path fill="#1F5EFF" d="M16 16H80V80H64V32H16Z"/>
+  <path class="frame" d="M96 0H112V48H160V64H96Z"/>
+  <path fill="#1F5EFF" d="M176 32H240V48H192V80H240V96H176Z"/>
+  <path class="frame" d="M40 112H216A40 40 0 0 1 256 152V200A40 40 0 0 1 216 240H40A40 40 0 0 1 0 200V152A40 40 0 0 1 40 112Z"/>
+  <path fill="#FFFFFF" d="M40 128H216A24 24 0 0 1 240 152V200A24 24 0 0 1 216 224H40A24 24 0 0 1 16 200V152A24 24 0 0 1 40 128Z"/>
+  <path fill="#1F5EFF" d="M48 144H64V208H48Z"/>
+  <path fill="#111318" d="M160 144H192V160H208V192H192V208H160V192H144V160H160Z M160 160V192H192V160ZM192 192H224V208H208Z"/>
+</svg>
