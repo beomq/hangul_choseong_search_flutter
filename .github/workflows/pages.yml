@@ -38,6 +38,7 @@ jobs:
         run: |
           cp site/index.html build/site/index.html
           cp site/styles.css build/site/styles.css
+          cp -R site/brand build/site/brand
           touch build/site/.nojekyll
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

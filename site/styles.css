@@ -71,7 +71,7 @@ svg {
 }
 
 .site-header {
-  height: 84px;
+  min-height: 84px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -87,24 +87,6 @@ svg {
   letter-spacing: -0.035em;
 }
 
-.brand-mark {
-  width: 36px;
-  height: 36px;
-  display: grid;
-  place-items: center;
-  border-radius: 11px;
-  color: white;
-  background: var(--blue);
-  box-shadow: 0 8px 18px rgba(31, 94, 255, 0.24);
-}
-
-.brand-mark.small {
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
-  font-size: 14px;
-}
-
 .brand-name span {
   color: var(--blue);
 }
@@ -113,7 +95,7 @@ svg {
   display: flex;
   align-items: center;
   gap: 34px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: #484a51;
 }
@@ -150,7 +132,7 @@ svg {
   color: #6b6d73;
   background: transparent;
   cursor: pointer;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 800;
   transition:
     color 180ms ease,
@@ -172,7 +154,7 @@ svg {
   padding: 0 16px;
   border: 1px solid var(--line);
   border-radius: 100px;
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   background: rgba(255, 255, 255, 0.45);
   transition:
@@ -207,7 +189,7 @@ svg {
 .eyebrow,
 .section-kicker {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -235,7 +217,7 @@ svg {
 
 .hero h1 {
   margin: 28px 0 22px;
-  font-size: clamp(54px, 6.2vw, 80px);
+  font-size: clamp(3.375rem, 6.2vw, 5rem);
   line-height: 1.05;
   letter-spacing: -0.07em;
 }
@@ -264,7 +246,7 @@ svg {
 .hero-lead {
   margin: 0;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 1.0625rem;
   line-height: 1.8;
   letter-spacing: -0.02em;
 }
@@ -276,7 +258,7 @@ svg {
   gap: 8px;
   margin-top: 18px;
   color: #686a72;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   transition: color 180ms ease;
 }
@@ -291,7 +273,7 @@ svg {
   color: white;
   background: var(--ink);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 0.5rem;
   letter-spacing: 0.08em;
 }
 
@@ -319,7 +301,7 @@ svg {
   gap: 12px;
   padding: 0 22px;
   border-radius: 12px;
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 800;
   transition:
     transform 180ms ease,
@@ -358,7 +340,7 @@ svg {
 }
 
 .install-pill {
-  height: 52px;
+  min-height: 52px;
   display: flex;
   align-items: center;
   border: 1px solid var(--line);
@@ -372,7 +354,7 @@ svg {
   overflow: hidden;
   padding: 0 14px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.6875rem;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
@@ -391,6 +373,8 @@ svg {
 }
 
 .install-pill button {
+  height: auto;
+  align-self: stretch;
   padding: 0 12px;
 }
 
@@ -408,7 +392,7 @@ svg {
 }
 
 .copy-label {
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
 }
 
@@ -425,7 +409,7 @@ svg {
 }
 
 .hero-stats dt {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: -0.04em;
 }
@@ -434,7 +418,7 @@ svg {
   margin: 4px 0 0;
   color: #85868b;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
   line-height: 1.45;
   text-transform: uppercase;
 }
@@ -571,13 +555,13 @@ svg {
   padding-right: 33px;
   color: #777c86;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .preview-code {
   padding: 25px 28px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.6875rem;
   line-height: 1.65;
 }
 
@@ -632,18 +616,18 @@ svg {
 .preview-result small {
   color: #78808c;
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 0.5rem;
 }
 
 .preview-result strong {
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 
 .preview-time {
   margin-left: auto;
   color: #7f8792;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
 }
 
 .playground-section {
@@ -675,7 +659,7 @@ svg {
 .quick-copy h2,
 .final-cta h2 {
   margin: 0;
-  font-size: clamp(40px, 5vw, 62px);
+  font-size: clamp(2.5rem, 5vw, 3.875rem);
   line-height: 1.14;
   letter-spacing: -0.055em;
 }
@@ -685,7 +669,7 @@ svg {
 .final-cta > p {
   margin: 0;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 0.9375rem;
   line-height: 1.85;
 }
 
@@ -720,7 +704,7 @@ svg {
   margin: 0;
   color: #85878d;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .live-badge {
@@ -730,7 +714,7 @@ svg {
   gap: 6px;
   color: #4f7b61;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
   letter-spacing: 0.08em;
 }
 
@@ -747,7 +731,7 @@ svg {
 }
 
 .search-control {
-  height: 70px;
+  min-height: 70px;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -778,12 +762,12 @@ svg {
 
 .search-control input {
   width: 100%;
-  height: 100%;
+  align-self: stretch;
   border: 0;
   outline: 0;
   color: var(--ink);
   background: transparent;
-  font-size: 22px;
+  font-size: 1.375rem;
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -805,13 +789,13 @@ svg {
   color: #94969c;
   background: #f5f4f0;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
   text-align: center;
 }
 
 #clear-search {
-  width: 28px;
-  height: 28px;
+  width: 1.75rem;
+  height: 1.75rem;
   border: 0;
   border-radius: 50%;
   display: grid;
@@ -838,7 +822,7 @@ svg {
   margin-right: 4px;
   color: #96979c;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
   text-transform: uppercase;
 }
 
@@ -848,7 +832,7 @@ svg {
   border-radius: 100px;
   color: #55575e;
   background: #f9f8f5;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
   cursor: pointer;
   transition:
@@ -873,14 +857,14 @@ svg {
 
 .results-meta p {
   margin: 0;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
 .results-meta span {
   color: #a0a1a5;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
 }
 
 .search-results {
@@ -902,15 +886,15 @@ svg {
 }
 
 .result-icon {
-  width: 46px;
-  height: 46px;
+  width: 2.875rem;
+  height: 2.875rem;
   flex: 0 0 auto;
   display: grid;
   place-items: center;
   border-radius: 13px;
   color: var(--blue);
   background: rgba(31, 94, 255, 0.08);
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 800;
 }
 
@@ -921,7 +905,7 @@ svg {
 .result-copy strong {
   display: block;
   overflow: hidden;
-  font-size: 14px;
+  font-size: 0.875rem;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -930,7 +914,7 @@ svg {
   display: block;
   margin-top: 4px;
   color: #8e9096;
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .result-choseong {
@@ -940,7 +924,7 @@ svg {
   color: #6f7177;
   background: #f2f1ed;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
   white-space: nowrap;
 }
 
@@ -957,11 +941,11 @@ svg {
   display: block;
   margin-bottom: 6px;
   color: var(--ink);
-  font-size: 15px;
+  font-size: 0.9375rem;
 }
 
 .empty-results span {
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 
 .playground-footer {
@@ -973,7 +957,7 @@ svg {
   border-top: 1px solid var(--line);
   color: #96979c;
   background: #faf9f6;
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .playground-footer code {
@@ -1012,7 +996,7 @@ svg {
   top: -95px;
   right: 18px;
   color: rgba(255, 255, 255, 0.025);
-  font-size: 340px;
+  font-size: 21.25rem;
   font-weight: 800;
   line-height: 1;
   transform: rotate(8deg);
@@ -1031,7 +1015,7 @@ svg {
 
 .global-heading h2 {
   margin: 0;
-  font-size: clamp(42px, 4.7vw, 58px);
+  font-size: clamp(2.625rem, 4.7vw, 3.625rem);
   line-height: 1.12;
   letter-spacing: -0.055em;
 }
@@ -1043,7 +1027,7 @@ svg {
 .global-intro p {
   margin: 0;
   color: #a7abb5;
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.8;
 }
 
@@ -1056,7 +1040,7 @@ svg {
   padding-bottom: 4px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.28);
   color: white;
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
@@ -1098,7 +1082,7 @@ svg {
   justify-content: space-between;
   color: rgba(255, 255, 255, 0.58);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 0.5rem;
   letter-spacing: 0.1em;
 }
 
@@ -1119,7 +1103,7 @@ svg {
 .global-demo-label {
   margin: 34px 0 12px;
   color: rgba(255, 255, 255, 0.68);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .global-query {
@@ -1135,7 +1119,7 @@ svg {
 .global-query > strong {
   min-width: 88px;
   color: white;
-  font-size: 43px;
+  font-size: 2.6875rem;
   line-height: 1;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -1152,7 +1136,7 @@ svg {
 }
 
 .global-query span {
-  font-size: 10px;
+  font-size: 0.625rem;
   font-weight: 700;
 }
 
@@ -1160,7 +1144,7 @@ svg {
   margin-top: 4px;
   color: rgba(255, 255, 255, 0.48);
   font-family: var(--font-mono);
-  font-size: 8px;
+  font-size: 0.5rem;
 }
 
 .global-arrow {
@@ -1198,8 +1182,8 @@ svg {
 }
 
 .global-avatar {
-  width: 40px;
-  height: 40px;
+  width: 2.5rem;
+  height: 2.5rem;
   flex: 0 0 auto;
   display: grid;
   place-items: center;
@@ -1218,40 +1202,40 @@ svg {
   margin-bottom: 3px;
   color: #999ba1;
   font-family: var(--font-mono);
-  font-size: 7px;
+  font-size: 0.4375rem;
   letter-spacing: 0.08em;
 }
 
 .global-result strong {
   display: block;
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 .global-result em {
   margin-left: 6px;
   color: #8a8c92;
-  font-size: 9px;
+  font-size: 0.5625rem;
   font-style: normal;
   font-weight: 600;
 }
 
 .global-check {
-  width: 26px;
-  height: 26px;
+  width: 1.625rem;
+  height: 1.625rem;
   flex: 0 0 auto;
   display: grid;
   place-items: center;
   margin-left: auto;
   border-radius: 50%;
   background: var(--lime);
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 800;
 }
 
 .global-demo-note {
   margin: 18px 0 0;
   color: rgba(255, 255, 255, 0.62);
-  font-size: 9px;
+  font-size: 0.5625rem;
   line-height: 1.65;
 }
 
@@ -1284,19 +1268,19 @@ svg {
 .global-use-cases article > span {
   color: var(--lime);
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
 }
 
 .global-use-cases h3 {
   margin: 0 0 6px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   letter-spacing: -0.02em;
 }
 
 .global-use-cases p {
   margin: 0;
   color: #8f949f;
-  font-size: 10px;
+  font-size: 0.625rem;
   line-height: 1.65;
 }
 
@@ -1338,7 +1322,7 @@ svg {
   align-self: flex-end;
   opacity: 0.55;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .rule-visual {
@@ -1351,15 +1335,15 @@ svg {
 }
 
 .rule-visual > span {
-  width: 58px;
-  height: 58px;
+  width: 3.625rem;
+  height: 3.625rem;
   display: grid;
   place-items: center;
   border-radius: 16px;
   color: var(--ink);
   background: white;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 800;
   transform: rotate(-4deg);
 }
@@ -1386,19 +1370,19 @@ svg {
   padding-inline: 8px;
   border: 1px solid currentColor;
   border-radius: 10px;
-  font-size: 11px;
+  font-size: 0.6875rem;
 }
 
 .rule-card h3 {
   margin: auto 0 9px;
-  font-size: 20px;
+  font-size: 1.25rem;
   letter-spacing: -0.035em;
 }
 
 .rule-card p {
   margin: 0;
   opacity: 0.68;
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.65;
 }
 
@@ -1434,7 +1418,7 @@ svg {
   margin-top: 30px;
   padding-bottom: 3px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.28);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
 }
 
@@ -1464,7 +1448,7 @@ svg {
   padding-left: 55px;
   color: #737782;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 0.625rem;
 }
 
 .code-panel-header button {
@@ -1474,7 +1458,7 @@ svg {
   border-left: 0;
   color: #858a95;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
 }
 
 .code-panel-header button:hover {
@@ -1486,7 +1470,7 @@ svg {
   padding: 34px;
   overflow-x: auto;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 0.75rem;
   line-height: 1.8;
 }
 
@@ -1500,18 +1484,8 @@ svg {
 }
 
 .cta-mark {
-  width: 76px;
-  height: 76px;
-  display: grid;
-  place-items: center;
+  display: block;
   margin: 0 auto 28px;
-  border-radius: 22px;
-  color: white;
-  background: var(--blue);
-  box-shadow: 0 18px 38px rgba(31, 94, 255, 0.25);
-  font-size: 30px;
-  font-weight: 800;
-  transform: rotate(-5deg);
 }
 
 .final-cta > p:not(.section-kicker) {
@@ -1537,14 +1511,14 @@ svg {
 .site-footer > p {
   color: #9a9b9f;
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 0.5625rem;
 }
 
 .site-footer > div {
   display: flex;
   gap: 24px;
   color: #6b6d73;
-  font-size: 11px;
+  font-size: 0.6875rem;
   font-weight: 700;
 }
 
@@ -1656,7 +1630,7 @@ svg {
   }
 
   .site-header {
-    height: 72px;
+    min-height: 72px;
   }
 
   .header-actions {
@@ -1666,7 +1640,7 @@ svg {
   .locale-switcher button {
     min-height: 32px;
     padding-inline: 9px;
-    font-size: 10px;
+    font-size: 0.625rem;
   }
 
   .header-github {
@@ -1677,7 +1651,7 @@ svg {
   }
 
   .brand-name {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
 
   .hero {
@@ -1687,11 +1661,11 @@ svg {
   }
 
   .hero h1 {
-    font-size: 48px;
+    font-size: 3rem;
   }
 
   html[lang="en"] .hero h1 {
-    font-size: 42px;
+    font-size: 2.625rem;
   }
 
   .hero-lead br {
@@ -1734,7 +1708,7 @@ svg {
 
   .preview-code {
     padding: 22px;
-    font-size: 9px;
+    font-size: 0.5625rem;
   }
 
   .playground-section,
@@ -1747,7 +1721,7 @@ svg {
   .global-heading h2,
   .quick-copy h2,
   .final-cta h2 {
-    font-size: 40px;
+    font-size: 2.5rem;
   }
 
   .playground-card {
@@ -1759,13 +1733,13 @@ svg {
   }
 
   .search-control {
-    height: 62px;
+    min-height: 62px;
     gap: 11px;
     padding-inline: 13px;
   }
 
   .search-control input {
-    font-size: 18px;
+    font-size: 1.125rem;
   }
 
   .search-control kbd {
@@ -1795,7 +1769,7 @@ svg {
   }
 
   .global-heading h2 {
-    font-size: 38px;
+    font-size: 2.375rem;
   }
 
   .global-content {
@@ -1813,7 +1787,7 @@ svg {
 
   .global-query > strong {
     min-width: 100px;
-    font-size: 32px;
+    font-size: 2rem;
   }
 
   .global-query div {
@@ -1840,7 +1814,7 @@ svg {
 
   .code-panel pre {
     padding: 25px 20px;
-    font-size: 10px;
+    font-size: 0.625rem;
   }
 
   .final-cta {
@@ -1856,6 +1830,38 @@ svg {
     flex-direction: column;
     justify-content: center;
     gap: 20px;
+  }
+}
+
+/* Narrow for the reader's text size: up to 352px at the default size,
+   704px at 200%, and tablets only when the text is enlarged. */
+@media (max-width: 22rem), (min-width: 705px) and (max-width: 32rem) {
+  .hero,
+  .section-heading,
+  .global-heading,
+  .global-content,
+  .quick-start-inner,
+  .rule-grid,
+  .search-results {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-header,
+  .hero-stats,
+  .global-query,
+  .result-card {
+    flex-wrap: wrap;
+  }
+
+  .keep-word,
+  .result-copy strong {
+    white-space: normal;
+  }
+
+  .install-pill code {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
 
