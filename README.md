@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/beomq/hangul_choseong_search_flutter/main/logo.png" alt="Hangul Choseong Search logo" width="96">
+
 # Hangul Choseong Search
 
 `hangul_choseong_search` is a pure Dart package for choseong (initial consonant) search in Korean text. It works in Dart and Flutter apps and has no runtime dependencies.
