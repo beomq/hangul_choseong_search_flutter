@@ -16,6 +16,13 @@ void main() {
       expect(matchesByChoseong('리모컨', 'ㄹ'), isTrue);
       expect(matchesByChoseong('사과Apple', 'ㅅㄱa'), isTrue);
     });
+
+    test('composes a modern final after an open syllable only', () {
+      expect(matchesByChoseong('한글', '하\u11ab글'), isTrue);
+      expect(matchesByChoseong('하\u11ab글', '하'), isFalse);
+      expect(getChoseong('가\u11a8히\u11c2'), 'ㄱㅎ');
+      expect(getChoseong('각\u11a8가\u11c3가ㄱ'), 'ㄱ\u11a8ㄱ\u11c3ㄱㄱ');
+    });
   });
 
   group('filterByChoseongKey', () {
