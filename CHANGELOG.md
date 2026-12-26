@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Fixed choseong extraction and search when a modern Hangul syllable without a final consonant is followed by a conjoining final. For example, `하\u11AB글` now matches `한글`. Standalone initials in queries such as `라ㅁ` still work as wildcards.
+
 ## 0.1.0
 
 ### Source-compatible additions

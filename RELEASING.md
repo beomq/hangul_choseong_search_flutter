@@ -1,18 +1,18 @@
 # Releasing
 
-This checklist prepares `hangul_choseong_search` 0.1.0 for release. Run commands from the package root. Local checks don't write to GitHub or pub.dev.
+This checklist prepares `hangul_choseong_search` 0.1.1 for release. Run commands from the package root. Local checks don't write to GitHub or pub.dev.
 
 ## 1. Confirm the release identity
 
 ```sh
-test "$(grep -c '^version: 0.1.0$' pubspec.yaml)" -eq 1
-test "$(grep -c '^## 0.1.0$' CHANGELOG.md)" -eq 1
+test "$(grep -c '^version: 0.1.1$' pubspec.yaml)" -eq 1
+test "$(grep -c '^## 0.1.1$' CHANGELOG.md)" -eq 1
 test "$(grep -c '^name: hangul_choseong_search$' pubspec.yaml)" -eq 1
 git diff --check
 git status --short
 ```
 
-Review the 0.1.0 changelog against the final diff. Confirm that the working tree contains only intended release changes and that the release commit is the commit being checked.
+Review the 0.1.1 changelog against the final diff. Confirm that the working tree contains only intended release changes and that the release commit is the commit being checked.
 
 ## 2. Run local quality checks
 
@@ -54,11 +54,11 @@ Verify that GitHub `main` points to the reviewed commit before continuing.
 
 ### Gate B: create and push the tag
 
-Get separate approval to create `v0.1.0`, then run:
+Get separate approval to create `v0.1.1`, then run:
 
 ```sh
-git tag -a v0.1.0 -m "hangul_choseong_search 0.1.0"
-git push origin v0.1.0
+git tag -a v0.1.1 -m "hangul_choseong_search 0.1.1"
+git push origin v0.1.1
 ```
 
 If approval isn't given, don't create or push the tag.
@@ -71,17 +71,17 @@ Rerun the identity checks, quality checks, and publish dry run from the tagged c
 fvm dart pub publish
 ```
 
-Read the package name and version shown by the prompt before confirming. Don't use `--force`. Verify that pub.dev reports `hangul_choseong_search` version `0.1.0` before continuing.
+Read the package name and version shown by the prompt before confirming. Don't use `--force`. Verify that pub.dev reports `hangul_choseong_search` version `0.1.1` before continuing.
 
 ### Gate D: create a GitHub Release
 
 Get separate approval after the tag and published package are verified, then run:
 
 ```sh
-gh release create v0.1.0 \
+gh release create v0.1.1 \
   --repo beomq/hangul_choseong_search_flutter \
-  --title "hangul_choseong_search 0.1.0" \
+  --title "hangul_choseong_search 0.1.1" \
   --notes-from-tag
 ```
 
-Confirm that the release targets `v0.1.0` and links to the reviewed source. A tag, GitHub Release, or pub.dev publication is never implied by passing local checks.
+Confirm that the release targets `v0.1.1` and links to the reviewed source. A tag, GitHub Release, or pub.dev publication is never implied by passing local checks.
