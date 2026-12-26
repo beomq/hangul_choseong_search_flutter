@@ -200,9 +200,19 @@ final class _HangulNormalizer {
       final rune = runes[index];
 
       if (rune >= _syllableBase && rune <= _syllableEnd) {
-        final initialIndex =
-            (rune - _syllableBase) ~/ (_vowelCount * _trailingCount);
-        units.add(ModernSyllableUnit(rune, initialIndex));
+        final offset = rune - _syllableBase;
+        var syllable = rune;
+        // Only a conjoining final can complete an LV syllable. A compatibility
+        // consonant may be the next wildcard in a query such as 라ㅁ.
+        if (offset % _trailingCount == 0 && index + 1 < runes.length) {
+          final next = runes[index + 1];
+          if (next >= 0x11a8 && next <= 0x11c2) {
+            syllable += next - 0x11a7;
+            index++;
+          }
+        }
+        final initialIndex = offset ~/ (_vowelCount * _trailingCount);
+        units.add(ModernSyllableUnit(syllable, initialIndex));
         index++;
         continue;
       }
