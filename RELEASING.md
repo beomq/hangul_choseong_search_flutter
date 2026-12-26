@@ -42,6 +42,15 @@ Run the dry run again after any archive or metadata change. The final run must e
 
 Each action below changes an external service. Stop before every gate and get explicit maintainer approval for the exact commit and command. Don't combine these commands into an unattended script. Existing authenticated Git and pub.dev sessions must be managed outside the repository.
 
+### One-time setup for the owner (before pushing a tag)
+
+The first automated release is `v0.1.1`. Wait for the approved logo, version bump and publish workflow to reach `main` together. Do not retag a published version.
+
+1. In GitHub **Settings → Rules → Rulesets**, restrict creation of `v*` tags to the release owner and prevent moving or deleting them.
+2. In **Settings → Environments**, create `pub.dev`, allow only `v*` tags, and require owner review. If the owner pushes the tag, allow self-review.
+3. In [pub.dev Admin](https://pub.dev/packages/hangul_choseong_search/admin), enable automated publishing from GitHub Actions for `beomq/hangul_choseong_search_flutter` and `v{{version}}`.
+4. Require the GitHub Actions environment `pub.dev` and save. Do not tag until both the GitHub protections and pub.dev settings are in place.
+
 ### Gate A: push the reviewed commit
 
 Confirm the local release commit, get approval, then run:
@@ -63,7 +72,20 @@ git push origin v0.1.0
 
 If approval isn't given, don't create or push the tag.
 
-### Gate C: publish to pub.dev
+### Gate C: approve publication in GitHub Actions
+
+A new stable tag starts [Publish to pub.dev](.github/workflows/publish.yml).
+The tagged commit must be on `main` and the tag must match the root package
+version. Analysis, tests and a warning-free dry run must pass. The official
+Dart workflow validates and builds the archive before requesting approval.
+
+In **Actions → Review deployments**, verify the tag, commit and package list.
+Only the owner should approve `pub.dev`. Verify the version on pub.dev after
+publication. Do not run a separate manual publish or move a tag on failure.
+
+### Legacy manual path (tags predating automated publishing only)
+
+Do not use this path for a tag containing the publish workflow.
 
 Rerun the identity checks, quality checks, and publish dry run from the tagged commit. Inspect the archive list again. Get separate approval to publish, then run the interactive command:
 
