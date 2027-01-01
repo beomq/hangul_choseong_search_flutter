@@ -1,9 +1,13 @@
 import 'hangul_normalizer.dart';
 
 /// Matches [query] against a contiguous range of normalized [candidate] units.
-bool matchesChoseong(String candidate, String query) {
+bool matchesChoseong(String candidate, String query) =>
+    matchesChoseongQuery(candidate, normalizeHangulUnits(query));
+
+/// Reuses the normalized query across candidates of a single filter call.
+bool matchesChoseongQuery(String candidate, List<HangulUnit> queryUnits) {
+  if (queryUnits.isEmpty) return true;
   final candidateUnits = normalizeHangulUnits(candidate);
-  final queryUnits = normalizeHangulUnits(query);
 
   for (var start = 0;
       start <= candidateUnits.length - queryUnits.length;
