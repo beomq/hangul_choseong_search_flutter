@@ -79,8 +79,12 @@ List<T> filterByChoseongKey<T>(
   Iterable<T> items,
   String query,
   String Function(T item) keyOf,
-) =>
-    items.where((item) => matchesByChoseong(keyOf(item), query)).toList();
+) {
+  late final queryUnits = normalizeHangulUnits(query);
+  return items
+      .where((item) => matchesChoseongQuery(keyOf(item), queryUnits))
+      .toList();
+}
 
 /// Returns the strings from [items] that match [userInput].
 ///
